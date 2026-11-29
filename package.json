@@ -8,7 +8,7 @@
   ],
   "license": "ISC",
   "author": "Vaishnavi Medicharla",
-  "type": "commonjs",
+  "type": "module",
   "main": "index.js",
   "scripts": {
     "dev": "nodemon src/index.js"
